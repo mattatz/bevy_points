@@ -68,11 +68,11 @@ impl From<&PointsMaterial> for PointsMaterialKey {
 
 impl Material for PointsMaterial {
     fn vertex_shader() -> ShaderRef {
-        "embedded://bevy_points/shaders/points.wgsl".into()
+        "embedded://bevy_points/shaders/points.wesl".into()
     }
 
     fn fragment_shader() -> ShaderRef {
-        "embedded://bevy_points/shaders/points.wgsl".into()
+        "embedded://bevy_points/shaders/points.wesl".into()
     }
 
     fn alpha_mode(&self) -> AlphaMode {
